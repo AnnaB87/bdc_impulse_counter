@@ -1,1 +1,4 @@
 *.runs
+*.str
+*.jou
+*.log

@@ -1923,3 +1923,10 @@ launch_runs impl_1 -to_step write_bitstream -jobs 3
 Run output will be captured here: /home/stud2024/4bera/josy/Licznik-impulsow-z-wyswietlaczem-i-komunikacja-do-komputera/bcd/bcd.runs/synth_1/runme.log
 [Wed Dec 16 19:36:01 2026] Launched impl_1...
 Run output will be captured here: /home/stud2024/4bera/josy/Licznik-impulsow-z-wyswietlaczem-i-komunikacja-do-komputera/bcd/bcd.runs/impl_1/runme.log
+set_property PROBES.FILE {} [get_hw_devices xc7z020_1]
+set_property FULL_PROBES.FILE {} [get_hw_devices xc7z020_1]
+set_property PROGRAM.FILE {/home/stud2024/4bera/josy/Licznik-impulsow-z-wyswietlaczem-i-komunikacja-do-komputera/bcd/bcd.runs/impl_1/top.bit} [get_hw_devices xc7z020_1]
+program_hw_devices [get_hw_devices xc7z020_1]
+INFO: [Labtools 27-3164] End of startup status: HIGH
+refresh_hw_device [lindex [get_hw_devices xc7z020_1] 0]
+INFO: [Labtools 27-1434] Device xc7z020 (JTAG device index = 1) is programmed with a design that has no supported soft debug core(s) in it.

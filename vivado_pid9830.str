@@ -3818,3 +3818,50 @@ dismissDialog("Launch Runs"); // cX (dialog106)
 // Tcl Message: [Wed Dec 16 19:36:01 2026] Launched synth_1... Run output will be captured here: /home/stud2024/4bera/josy/Licznik-impulsow-z-wyswietlaczem-i-komunikacja-do-komputera/bcd/bcd.runs/synth_1/runme.log [Wed Dec 16 19:36:01 2026] Launched impl_1... Run output will be captured here: /home/stud2024/4bera/josy/Licznik-impulsow-z-wyswietlaczem-i-komunikacja-do-komputera/bcd/bcd.runs/impl_1/runme.log 
 dismissDialog("Generate Bitstream"); // bk (Generate Bitstream Progress)
 // TclEventType: RUN_STATUS_CHANGE
+// HMemoryUtils.trashcanNow. Engine heap size: 6,216 MB. GUI used memory: 215 MB. Current time: 12/16/26, 7:36:36 PM CET
+// TclEventType: RUN_COMPLETED
+// TclEventType: RUN_STATUS_CHANGE
+// TclEventType: RUN_STEP_COMPLETED
+// TclEventType: RUN_STATUS_CHANGE
+// TclEventType: RUN_STEP_COMPLETED
+// HMemoryUtils.trashcanNow. Engine heap size: 6,216 MB. GUI used memory: 215 MB. Current time: 12/16/26, 7:37:16 PM CET
+// TclEventType: RUN_STEP_COMPLETED
+// Elapsed time: 80 seconds
+selectCodeEditor("top.sv", 443, 106); // ae (top.sv)
+// HMemoryUtils.trashcanNow. Engine heap size: 6,216 MB. GUI used memory: 216 MB. Current time: 12/16/26, 7:37:56 PM CET
+// TclEventType: RUN_COMPLETED
+// TclEventType: RUN_STATUS_CHANGE
+// HMemoryUtils.trashcanNow. Engine heap size: 6,216 MB. GUI used memory: 217 MB. Current time: 12/16/26, 7:38:36 PM CET
+// Elapsed time: 80 seconds
+dismissDialog("Bitstream Generation Completed"); // W.a (dialog107)
+selectTree(PAResourceEtoH.FlowNavigatorTreePanel_FLOW_NAVIGATOR_TREE, "[, Program and Debug, Open Hardware Manager, Open Target]", 34, false); // g (PAResourceEtoH.FlowNavigatorTreePanel_FLOW_NAVIGATOR_TREE, Flow Navigator Tree)
+// Run Command: PAResourceCommand.PACommandNames_OPEN_HW_TARGET
+selectTree(PAResourceEtoH.FlowNavigatorTreePanel_FLOW_NAVIGATOR_TREE, "[, Program and Debug, Open Hardware Manager]", 33, true); // g (PAResourceEtoH.FlowNavigatorTreePanel_FLOW_NAVIGATOR_TREE, Flow Navigator Tree) - Node
+// Run Command: PAResourceCommand.PACommandNames_OPEN_HARDWARE_MANAGER
+// Tcl (Dont Echo) Command: 'rdi::info_commands get_hw_probes'
+closeView(PAResourceOtoP.PAViews_PROJECT_SUMMARY, "Project Summary"); // x (PAResourceOtoP.PAViews_PROJECT_SUMMARY, PlanAheadTabProject Summary)
+selectButton(PAResourceOtoP.ProgramDebugTab_PROGRAM_DEVICE, "Program device"); // h (PAResourceOtoP.ProgramDebugTab_PROGRAM_DEVICE)
+// Run Command: PAResourceCommand.PACommandNames_PROGRAM_FPGA
+selectButton(PAResourceOtoP.ProgramFpgaDialog_PROGRAM, "Program", "Program Device"); // f (PAResourceOtoP.ProgramFpgaDialog_PROGRAM, RDIResource.BaseDialog_OK)
+dismissDialog("Program Device"); // aT (dialog108)
+// TclEventType: HW_DEVICE_CHANGE
+// Tcl Message: set_property PROBES.FILE {} [get_hw_devices xc7z020_1] 
+// Tcl Message: set_property FULL_PROBES.FILE {} [get_hw_devices xc7z020_1] 
+// TclEventType: HW_DEVICE_CHANGE
+// Tcl Message: set_property PROGRAM.FILE {/home/stud2024/4bera/josy/Licznik-impulsow-z-wyswietlaczem-i-komunikacja-do-komputera/bcd/bcd.runs/impl_1/top.bit} [get_hw_devices xc7z020_1] 
+// Tcl Message: program_hw_devices [get_hw_devices xc7z020_1] 
+// TclEventType: HW_DEVICE_CHANGE
+// Tcl Message: INFO: [Labtools 27-3164] End of startup status: HIGH 
+// TclEventType: HW_DEVICE_CHANGE
+// TclEventType: HW_SYSMON_CHANGE
+// TclEventType: HW_DEVICE_UPDATE
+// TclEventType: HW_DEVICE_CHANGE
+// TclEventType: HW_DEVICE_PROBES_CHANGE
+// TclEventType: DEBUG_PROBE_SET_CHANGE
+// TclEventType: HW_DEVICE_PROBES_CHANGE
+// Tcl Message: refresh_hw_device [lindex [get_hw_devices xc7z020_1] 0] 
+// Tcl Message: INFO: [Labtools 27-1434] Device xc7z020 (JTAG device index = 1) is programmed with a design that has no supported soft debug core(s) in it. 
+// 'D' command handler elapsed time: 3 seconds
+dismissDialog("Program Device"); // bk (Program Device Progress)
+// HMemoryUtils.trashcanNow. Engine heap size: 6,216 MB. GUI used memory: 218 MB. Current time: 12/16/26, 7:39:16 PM CET
+// HMemoryUtils.trashcanNow. Engine heap size: 6,216 MB. GUI used memory: 218 MB. Current time: 12/16/26, 7:39:56 PM CET
